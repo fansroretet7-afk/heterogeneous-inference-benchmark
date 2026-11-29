@@ -1,0 +1,10 @@
+device=mps, batch=16
+CPU only: 256.9 ms
+GPU only: 37.4 ms
+theory:   alpha*=0.13, T*=32.7 ms
+
+alpha  time_ms
+0.13   35.4
+0.25   48.4
+0.50   75.5
+0.75   107.4
